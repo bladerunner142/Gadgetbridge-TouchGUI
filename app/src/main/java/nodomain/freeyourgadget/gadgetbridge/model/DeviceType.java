@@ -687,6 +687,7 @@ import nodomain.freeyourgadget.gadgetbridge.devices.test.TestDeviceCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.teufel.TeufelMyndCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.thermalprinter.ThermalPrinterCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.tlw64.TLW64Coordinator;
+import nodomain.freeyourgadget.gadgetbridge.devices.touchgui.TouchGuiCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.ultrahuman.UltrahumanDeviceCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.ugreen.hitunemax5c.UgreenHituneMax5cCoordinator;
 import nodomain.freeyourgadget.gadgetbridge.devices.um25.Coordinator.UM25Coordinator;
@@ -1501,6 +1502,7 @@ public enum DeviceType {
     INNOVO_IP900BP_B(InnovoPulseOximeterCoordinator::new),
     ANKO_43721177(Anko43721177Coordinator::new),
     ANKO_43725717(Anko43725717Coordinator::new),
+    FASTRACK_TOUCHGUI(TouchGuiCoordinator::new),
     TEST(TestDeviceCoordinator::new);
 
     private final CoordinatorBuilder coordinatorBuilder;
